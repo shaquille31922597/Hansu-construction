@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('./assets/OpenSans-Regular.ttf') format('truetype');
+};
+
+@theme {
+    --font-openSans: 'Open Sans';
+}
