@@ -51,7 +51,36 @@ const App=()=> {
         <h1></h1>
         <p></p>
       </section>
-      <footer></footer>
+      <footer className="w-screen h-50 bg-black">
+        <h1 className="font-bold text-xl text-left text-[#A3A3A3]">Hansu Construction Ltd.</h1>
+        <div className="flex flex-nowrap gap-15 justify-center">
+          <h1 className="font-bold text-md text-[#FAFAFA]"></h1>
+          <ul>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+          </ul>
+        </div>
+        <div>
+          <h1 className="font-bold text-md text-[#FAFAFA]"></h1>
+          <ul>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+            <li className="font-semibold text-[#A3A3A3] text-sm"></li>
+          </ul>
+        </div>
+        <div className="flex flex-nowrap gap-2">
+          <div className="w-15 h-15 bg-[#A3A3A3] rounded-4xl"></div>
+          <div className="w-15 h-15 bg-[#A3A3A3] rounded-4xl"></div>
+          <div className="w-15 h-15 bg-[#A3A3A3] rounded-4xl"></div>
+          <div className="w-15 h-15 bg-[#A3A3A3] rounded-4xl"></div>
+        </div>
+        <p className="text-center text-white font-semibold text-sm">All Rights Reserved 2026.</p>
+      </footer>
     </main>
   )
 }
